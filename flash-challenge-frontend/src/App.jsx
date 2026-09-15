@@ -1,4 +1,9 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Home from './pages/Home/Home';
+import Login from './pages/Login-Register/Login';
 import Navbar from './components/Navbar/Navbar';
+
+/*
 
 function App() {
   return (
@@ -10,3 +15,22 @@ function App() {
 }
 
 export default App
+*/
+
+function App() {
+  return (
+    <BrowserRouter>
+      {/* A Navbar a Routes-on kívül van, így minden oldalon látszani fog! */}
+      <Navbar /> 
+      
+      <main className="mainContent">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/login" element={<Login />} />
+        </Routes>
+      </main>
+    </BrowserRouter>
+  )
+}
+
+export default App;

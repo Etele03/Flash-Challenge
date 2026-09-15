@@ -1,5 +1,6 @@
 import './Navbar.css';
 import ActionButton from '../Buttons/ActionButton';
+import { Link } from 'react-router-dom';
 
 function Navbar() {
   return (
@@ -25,14 +26,15 @@ function Navbar() {
               </a>
             </li>
             <li>
-              <a href="#about">About</a>
+              <Link to="/" className="home-page-link">Vissza gomb</Link>
             </li>
           </ul>
         </div>
 
         {/* Jobb oldal: Bejelentkezés és gomb */}
         <div className="navbar-right">
-          <a href="#signin" className="sign-in-link">Bejelentkezés</a>
+          {/*<a href="#signin" className="sign-in-link">Bejelentkezés</a> */}
+          <Link to="/login" className="sign-in-link">Sign in</Link>
           <ActionButton title="Regisztráció" />
         </div>
 
