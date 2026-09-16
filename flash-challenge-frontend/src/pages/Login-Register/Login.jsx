@@ -1,23 +1,33 @@
-import './Login.css';
+import './Login-Registration.css';
+import LoginRegistrationButton from "../../components/Buttons/LoginRegistrationButton";
+import { Link } from 'react-router-dom';
 
 function Login() {
   return (
     <div className="login wrap">
       <h2>Bejelentkezés</h2>
       <div className="input-group">
-        <input required type="text" name="text" autoComplete="off" className="input" />
+        <input required type="text" name="email" autoComplete="off" className="input" />
         <label className="user-label">Email</label>
       </div>
 
       <div className="input-group">
-        <input required type="text" name="text" autoComplete="off" className="input" />
+        <input required type="password" name="password" autoComplete="off" className="input" />
         <label className="user-label">Jelszó</label>
       </div>
+
+      <div className="Button-Wrapper">
+        <LoginRegistrationButton />
+      </div>
+      <div className="Registration-Link-Wrapper">
+        <p>Nincs még fiókod? <Link to="/registration" className="registration-in-link">Regisztrálj itt!</Link></p>
+      </div>
+
     </div>
   )
 }
 
 export default Login;
 
-// TODO: Regisztráció gomb a bejelentkezésnél + bejelentkezés gomb
+// TODO: Hiba kezelés kell megoldalni az email és jelszónál.
 

@@ -1,19 +1,20 @@
-
+/* TODO: classokat specializálni hogy ne legyenek globalisak amik nem azok. */
 .login {
+  display: flexbox;
+  justify-self: center;
+  margin-top: 15vh;
+
   width: 340px;
-  /* height: 400px; */
-  margin-right: auto;
-  margin-left: auto;
+  
   background: #2c2c2c;
   padding: 2rem;
   border-radius: 17px;
 
   h2{
-    margin-bottom: rem;
+    margin-bottom:3rem;
   }
 
 }
-
 
 .input-group {
  position: relative;
@@ -24,7 +25,7 @@
  border-radius: 1rem;
  background: none;
  padding: 1rem;
- margin-bottom: 1rem;
+ margin-bottom: 2rem;
  font-size: 1rem;
  color: #f5f5f5;
  transition: border 150ms cubic-bezier(0.4,0,0.2,1);
@@ -50,4 +51,29 @@
  background-color: #2c2c2c;
  padding: 0 .2em;
  color: var(--button-color);
+}
+
+.Button-Wrapper{
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.Registration-Link-Wrapper{
+  display: flex;
+  justify-content: center;
+
+  p{
+    margin-top: 1rem;
+    font-size: smaller;
+  }
+}
+
+.registration-in-link{
+  color: greenyellow;
+  text-decoration: none;
+}
+.registration-in-link:focus{
+  outline: none;
+  text-decoration: underline;
 }
