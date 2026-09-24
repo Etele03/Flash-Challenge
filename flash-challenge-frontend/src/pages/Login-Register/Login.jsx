@@ -17,7 +17,7 @@ function Login() {
       </div>
 
       <div className="Button-Wrapper">
-        <LoginRegistrationButton />
+        <LoginRegistrationButton title = "Bejelentkezés"/>
       </div>
       <div className="Registration-Link-Wrapper">
         <p>Nincs még fiókod? <Link to="/registration" className="registration-in-link">Regisztrálj itt!</Link></p>

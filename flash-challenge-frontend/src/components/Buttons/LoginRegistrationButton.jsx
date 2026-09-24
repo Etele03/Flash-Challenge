@@ -1,10 +1,10 @@
 import './LoginRegistrationButton.css';
 
 
-function LoginRegistrationButton() {
+function LoginRegistrationButton(props) {
     return (
         <button className="loginButton">
-            Bejelentkezés
+            <span class="text">{props.title}</span>
         </button>
     );
 }
