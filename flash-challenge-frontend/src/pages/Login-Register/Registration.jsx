@@ -40,29 +40,32 @@ function Registration() {
         </div>
 
         <div className="input-group">
-          <input required type="text" name="text" autoComplete="off" className="input" />
+          <input required type="date" name="text" autoComplete="off" className="input" min="1900-01-01" max="2026-12-31" />
           <label className="user-label">Születési dátum</label>
         </div>
 
         <div className="input-group">
-          <input required type="text" name="text" autoComplete="off" className="input" />
+          <select required type="text" defaultValue="" name="text" autoComplete="off" className="input">
+            <option value="" disabled hidden></option>
+            <option value="ferfi">Férfi</option>
+            <option value="no">Nő</option>
+            <option value="egyeb">Nem szeretném megadni</option>
+          </select>
+
+
           <label className="user-label">Nem</label>
         </div>
 
       </div>
 
       <div className="Button-Wrapper">
-        <LoginRegistrationButton title = "Fiók létrehozása"/>
+        <LoginRegistrationButton title="Fiók létrehozása" />
       </div>
-      <div className="Registration-Link-Wrapper">
-        <p>Nincs még fiókod?</p>
-      </div>
-
     </div>
   )
 }
 
 export default Registration;
 
-// TODO: Regisztráció gomb a bejelentkezésnél + bejelentkezés gomb
+// TODO: Date melleti naptar ikont megcsinalni szebbre
 
