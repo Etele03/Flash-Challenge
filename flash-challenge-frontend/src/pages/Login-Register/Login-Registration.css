@@ -1,7 +1,7 @@
 /* TODO: classokat specializálni hogy ne legyenek globalisak amik nem azok. */
 .login,
 .register {
-  /* display; */
+
   justify-self: center;
   margin-top: 15vh;
 

@@ -39,6 +39,8 @@ function Navbar() {
         </div>
 
       </nav>
+
+      <i className="fa-regular fa-circle-user profile-icon"></i>
     </div>
   );
 }
