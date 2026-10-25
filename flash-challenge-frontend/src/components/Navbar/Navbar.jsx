@@ -6,14 +6,14 @@ function Navbar() {
   return (
     <div className="navbar-wrapper">
       <nav className="navbar">
-        
+
         {/* Bal oldal: Logó és fő linkek */}
         <div className="navbar-left">
           <div className="navbar-logo">
             {/* Ide jöhet egy igazi SVG vagy kép logó is */}
             <span className="logo-icon">💠</span>
           </div>
-          
+
           <ul className="navbar-links">
             <li>
               <a href="#developers">
@@ -40,7 +40,9 @@ function Navbar() {
 
       </nav>
 
-      <i className="fa-regular fa-circle-user profile-icon"></i>
+      <Link to="/profile">
+        <i className="fa-regular fa-circle-user profile-icon"></i>
+      </Link>
     </div>
   );
 }

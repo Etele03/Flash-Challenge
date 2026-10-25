@@ -3,6 +3,7 @@ import Home from './pages/Home/Home';
 import Login from './pages/Login-Register/Login';
 import Navbar from './components/Navbar/Navbar';
 import Registration from './pages/Login-Register/Registration';
+import Profile from './pages/Profile/Profile';
 
 /*
 
@@ -29,6 +30,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/login" element={<Login />} />
           <Route path="/registration" element={<Registration />} />
+          <Route path="/profile" element={<Profile />}/>
         </Routes>
       </main>
     </BrowserRouter>
