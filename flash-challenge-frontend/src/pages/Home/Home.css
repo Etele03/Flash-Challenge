@@ -1,0 +1,38 @@
+.asd {
+    width: 10ch;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: type 2.5s steps(10) forwards;
+}
+
+@keyframes type {
+    from {
+        width: 0;
+    }
+}
+
+.home-wrapper{
+    scroll-behavior: smooth;
+}
+
+.first-card {
+    background-color: transparent;
+    height: 100vh;
+    z-index: 0;
+
+}
+
+.second-card {
+    z-index: 1;
+    background-color: var(--secondary-bg-color);
+    height: 110dvh;
+    border-radius: 4rem 4rem 0 0;
+}
+
+.third-card {
+    z-index: 2;
+    background-color: var(--bg-color);
+    height: 110dvh;
+    border-radius: 4rem 4rem 0 0;
+}
+

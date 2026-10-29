@@ -1,12 +1,14 @@
 :root{
   /* Alapszínek */
-  --bg-color: #333333;
-  --bg-color-temp: #1A1A1A;
-  --text-color: #FFFFFF;
+  --bg-color: #FFFFFF;
+  --secondary-bg-color: #172A3A;
+  --text-color: #172A3A;
+  --secondary-text-color: #FFFFFF;
   --button-color: #FFFF00;
-  --accent-color: #F2E6C0;
+  --accent-color: #d9dee2;
+  --secondary-accent-color: #F2B705;
 
-  background-color: var(--bg-color-temp);
+  background-color: var(--bg-color);
   color: var(--text-color);
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -16,7 +18,12 @@ body{
   padding: 0;
 }
 
-.mainContent{
+/* .mainContent{
   padding: 20px;
-}
+} */
 
+/* --tomato-jam: #D92332ff;
+--deep-space-blue: #172A3Aff;
+--platinum: #F4F6F7ff;
+--white: #FFFFFFff;
+--amber-gold: #F2B705ff; */
