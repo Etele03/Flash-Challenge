@@ -9,8 +9,8 @@ function Navbar() {
 
         {/* Bal oldal: Logó és fő linkek */}
         <div className="navbar-left">
-          <div className="navbar-logo">
-            {/* Ide jöhet egy igazi SVG vagy kép logó is */}
+            <div className="navbar-logo">
+              {/* Ide jöhet egy igazi SVG vagy kép logó is */}
             <span className="logo-icon">💠</span>
           </div>
 
@@ -27,6 +27,9 @@ function Navbar() {
             </li>
             <li>
               <Link to="/" className="home-page-link">Vissza gomb</Link>
+            </li>
+            <li>
+              <Link to="/events" className="home-page-link">Versenyek</Link>
             </li>
           </ul>
         </div>

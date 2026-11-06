@@ -4,6 +4,7 @@ import Login from './pages/Login-Register/Login';
 import Navbar from './components/Navbar/Navbar';
 import Registration from './pages/Login-Register/Registration';
 import Profile from './pages/Profile/Profile';
+import Events from './pages/Events/Events'
 
 /*
 
@@ -30,7 +31,9 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/login" element={<Login />} />
           <Route path="/registration" element={<Registration />} />
-          <Route path="/profile" element={<Profile />}/>
+          <Route path="/profile" element={<Profile />} />
+          <Route path="/events" element={<Events />} />
+
         </Routes>
       </main>
     </BrowserRouter>

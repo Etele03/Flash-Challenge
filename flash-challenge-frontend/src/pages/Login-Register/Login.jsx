@@ -7,12 +7,12 @@ function Login() {
     <div className="login wrap">
       <h2>Bejelentkezés</h2>
       <div className="input-group">
-        <input required type="text" name="email" autoComplete="off" className="input" />
+        <input required type="text" name="email" autoComplete="off" className="login-input" />
         <label className="user-label">Email</label>
       </div>
 
       <div className="input-group">
-        <input required type="password" name="password" autoComplete="off" className="input" />
+        <input required type="password" name="password" autoComplete="off" className="login-input" />
         <label className="user-label">Jelszó</label>
       </div>
 

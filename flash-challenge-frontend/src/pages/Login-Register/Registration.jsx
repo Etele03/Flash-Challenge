@@ -9,43 +9,43 @@ function Registration() {
       <div className="input-wrapper">
 
         <div className="input-group">
-          <input required type="text" name="text" autoComplete="off" className="input" />
+          <input required type="text" name="text" autoComplete="off" className="login-input" />
           <label className="user-label">Csaladnév</label>
         </div>
 
         <div className="input-group">
-          <input required type="text" name="text" autoComplete="off" className="input" />
+          <input required type="text" name="text" autoComplete="off" className="login-input" />
           <label className="user-label">Keresztnév</label>
         </div>
 
         <div className="input-group">
-          <input required type="text" name="text" autoComplete="off" className="input" />
+          <input required type="text" name="text" autoComplete="off" className="login-input" />
           <label className="user-label">Felhasználó név</label>
         </div>
 
 
         <div className="input-group">
-          <input required type="text" name="text" autoComplete="off" className="input" />
+          <input required type="text" name="text" autoComplete="off" className="login-input" />
           <label className="user-label">Email</label>
         </div>
 
         <div className="input-group">
-          <input required type="password" name="text" autoComplete="off" className="input" />
+          <input required type="password" name="text" autoComplete="off" className="login-input" />
           <label className="user-label">Jelszó</label>
         </div>
 
         <div className="input-group">
-          <input required type="password" name="text" autoComplete="off" className="input" />
+          <input required type="password" name="text" autoComplete="off" className="login-input" />
           <label className="user-label">Jelszó újra</label>
         </div>
 
         <div className="input-group">
-          <input required type="date" name="text" autoComplete="off" className="input" min="1900-01-01" max="2026-12-31" />
+          <input required type="date" name="text" autoComplete="off" className="login-input" min="1900-01-01" max="2026-12-31" />
           <label className="user-label">Születési dátum</label>
         </div>
 
         <div className="input-group">
-          <select required type="text" defaultValue="" name="text" autoComplete="off" className="input">
+          <select required type="text" defaultValue="" name="text" autoComplete="off" className="login-input">
             <option value="" disabled hidden></option>
             <option value="ferfi">Férfi</option>
             <option value="no">Nő</option>
