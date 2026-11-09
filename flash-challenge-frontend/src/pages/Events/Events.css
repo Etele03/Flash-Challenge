@@ -12,57 +12,61 @@
     background-color: var(--secondary-bg-color);
     border-radius: 0 1rem 1rem 0;
     height: fit-content;
+
+
+    position: sticky;
+    top: 50vh;
+    transform: translateY(-50%);
+    align-self: flex-start;
+    z-index: 10;
+
 }
 
 .event-filters {
     padding: 3rem 1rem;
     display: flex;
     flex-direction: column;
-    gap: 3rem;
+    /* gap: 3rem; */
 }
 
 .name-filter {
     display: flex;
-    line-height: 50px;
-    align-items: center;
-    position: relative;
-    /* max-width: 190px; */
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    /* background-color: aqua; */
 }
 
-.event-name-input {
-    width: 100%;
-    height: 50px;
-    line-height: 50px;
-    padding: 0 1rem;
-    padding-left: 2.5rem;
-    border: 2px solid transparent;
-    border-radius: 8px;
-    outline: none;
-    background-color: #f3f3f4;
-    color: #0d0c22;
-    transition: .3s ease;
+hr {
+    color: var(--secondary-text-color);
+    width: 75%;
+    margin-bottom: 1.5rem;
 }
 
-.event-name-input::placeholder {
-    color: #9e9ea7;
+.city-filter {
+    /* background-color: aqua; */
+    margin-bottom: 1.5rem;
 }
 
-.event-name-input:focus,
-.event-name-input:hover {
-    outline: none;
-    border-color: rgba(234, 76, 137, 0.4);
-    background-color: #fff;
-    box-shadow: 0 0 0 4px rgb(234 76 137 / 10%);
+.city-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* gap: 1rem; */
+    row-gap: 1rem;
+    column-gap: 0.5rem;
+    padding: 0;
+
 }
 
-.event-name-srch-icon {
-    position: absolute;
-    left: 1rem;
-    fill: var(--secondary-bg-color);
-    width: 1rem;
-    height: 1rem;
+.city-filter-title {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: larger;
+    font-weight: 600;
+    color: var(--secondary-text-color);
+    display: flex;
+    justify-content: center;
 }
-
 
 
 
@@ -82,4 +86,11 @@
     margin: 0 auto;
 
 
+}
+
+footer{
+    margin-top: 10rem;
+    height:100vh;
+    background-color: var(--secondary-bg-color);
+    margin-bottom: 0;
 }
