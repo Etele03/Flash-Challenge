@@ -3,8 +3,7 @@ import Checkbox from '../../components/Buttons/Checkbox';
 import EventCityFilter from '../../components/Buttons/EventCityFilter';
 import EventCard from '../../components/EventCard/EventCard';
 import SearchBar from '../../components/SearchBar/SearchBar';
-import posztokKep from '../../assets/fogadalmi-templom-szeged.jpg';
-import temp from '../../assets/EH2027-posztok.jpg';
+import events from '../../data/events';
 
 function Events() {
     return (
@@ -14,7 +13,7 @@ function Events() {
                     <div className="event-filters">
                         <div className="name-filter">
 
-                            <SearchBar/>
+                            <SearchBar />
 
                         </div>
                         <hr />
@@ -47,19 +46,9 @@ function Events() {
 
                 <div className="events-card-container">
                     <div className="event-cards">
-                        <EventCard pic={posztokKep} picAlt={"Dóm"} name={"Szeged - Kékes"} distance={230} elevation={983} date={"2027.07.17"} />
-                        <EventCard pic={temp} picAlt={"asd"} name={"Elevation Hungary"} distance={230} elevation={983} date={"2027.07.17"} />
-                        <EventCard pic={posztokKep} />
-                        <EventCard pic={posztokKep} />
-                        <EventCard pic={temp} />
-                        <EventCard pic={posztokKep} />
-                        <EventCard pic={posztokKep} />
-                        <EventCard pic={temp} />
-                        <EventCard pic={posztokKep} />
-                        <EventCard pic={posztokKep} />
-                        <EventCard pic={temp} />
-                        <EventCard pic={posztokKep} />
-
+                        {events.map((event) => (
+                            <EventCard key={event.id} {...event} />
+                        ))}
                     </div>
                 </div>
             </div>

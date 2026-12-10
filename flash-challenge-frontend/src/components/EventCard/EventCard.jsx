@@ -1,8 +1,10 @@
 import styles from './EventCard.module.css';
 import LoginRegistrationButton from "../../components/Buttons/LoginRegistrationButton";
 import { Mountain, Road } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
+function EventCard({ id, pic, picAlt, name, distance, elevation, date }) {
+    const navigate = useNavigate();
 
-function EventCard({ pic, picAlt, name, distance, elevation, date }) {
     return (
         <article className={styles.card}>
             <div className={styles.imageContainer}>
@@ -27,7 +29,10 @@ function EventCard({ pic, picAlt, name, distance, elevation, date }) {
                 </div>
 
                 <div className={styles.buttonContainer}>
-                    <LoginRegistrationButton title="További információ" />
+                    <LoginRegistrationButton
+                        title="További információ"
+                        onClick={() => navigate(`/events/${id}`)}
+                    />
                 </div>
             </div>
         </article>

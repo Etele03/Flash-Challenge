@@ -3,8 +3,8 @@ import './LoginRegistrationButton.css';
 
 function LoginRegistrationButton(props) {
     return (
-        <button className="loginButton">
-            <span class="text">{props.title}</span>
+        <button className="loginButton" onClick={props.onClick}>
+            <span className="text">{props.title}</span>
         </button>
     );
 }

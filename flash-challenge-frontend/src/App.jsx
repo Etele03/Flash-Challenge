@@ -5,6 +5,7 @@ import Navbar from './components/Navbar/Navbar';
 import Registration from './pages/Login-Register/Registration';
 import Profile from './pages/Profile/Profile';
 import Events from './pages/Events/Events'
+import EventDetails from './pages/EventDetails/EventDetails';
 
 /*
 
@@ -33,6 +34,7 @@ function App() {
           <Route path="/registration" element={<Registration />} />
           <Route path="/profile" element={<Profile />} />
           <Route path="/events" element={<Events />} />
+          <Route path="/events/:id" element={<EventDetails />} />
 
         </Routes>
       </main>
