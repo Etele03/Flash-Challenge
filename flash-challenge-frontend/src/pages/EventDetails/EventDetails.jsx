@@ -1,8 +1,8 @@
 import { useParams, useNavigate } from 'react-router-dom';
-import { Mountain, Road } from 'lucide-react';
 import styles from './EventDetails.module.css';
 import LoginRegistrationButton from '../../components/Buttons/LoginRegistrationButton';
 import events from '../../data/events';
+import { ArrowRight, ArrowLeft } from 'lucide-react';
 
 function EventDetails() {
     const { id } = useParams();
@@ -23,35 +23,42 @@ function EventDetails() {
 
     return (
         <div className={styles.wrapper}>
-            <div className={styles.container}>
-                <div
-                    className={styles.hero}
-                    style={{ backgroundImage: `url(${event.pic})` }}
-                >
-                    <div className={styles.heroText}>
+            <button
+                className={styles.backLink}
+                onClick={() => navigate('/events')}
+            >
+                <ArrowLeft className={styles.backIcon} />
+                <span>Vissza a versenyekhez</span>
+            </button>
+
+            <div className={styles.card}>
+                <div className={styles.content}>
+                    <div
+                        className={styles.image}
+                        style={{ backgroundImage: `url(${event.pic})` }}
+                        role="img"
+                        aria-label={event.picAlt}
+                    />
+
+                    <div className={styles.info}>
                         <h1 className={styles.title}>{event.name}</h1>
-                        <p className={styles.date}>{event.date}</p>
+
+                        <h3 className={styles.subtitle}>Rövid leírás</h3>
+                        <p className={styles.description}>{event.description}</p>
+
+                        <hr className={styles.divider} />
+
+                        <p className={styles.price}>
+                            {event.price?.toLocaleString('hu-HU')} Ft
+                        </p>
                     </div>
                 </div>
 
-                <div className={styles.stats}>
-                    <div className={styles.metricsRow}>
-                        <div className={styles.metric}>
-                            <Road className={styles.icon} />
-                            <span className={styles.metricValue}>{event.distance} km</span>
-                            <span className={styles.metricLabel}>Táv</span>
-                        </div>
-                        <div className={styles.metric}>
-                            <Mountain className={styles.icon} />
-                            <span className={styles.metricValue}>{event.elevation} m</span>
-                            <span className={styles.metricLabel}>Szintemelkedés</span>
-                        </div>
-                    </div>
-
-                    <LoginRegistrationButton
-                        title="Vissza a versenyekhez"
-                        onClick={() => navigate('/events')}
-                    />
+            <div className={styles.buttonRow}>
+                <button className={styles.entryButton}>
+                        <span>Nevezés</span>
+                        <ArrowRight className={styles.entryIcon} />
+                    </button>
                 </div>
             </div>
         </div>
