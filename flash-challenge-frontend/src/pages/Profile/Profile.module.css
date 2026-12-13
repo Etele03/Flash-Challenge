@@ -1,0 +1,299 @@
+/* ----------------- OLDAL + KÁRTYA ----------------- */
+
+.wrapper {
+    padding: 2rem 4rem 4rem;
+    max-width: 90rem;
+    margin: 0 auto;
+}
+
+.card {
+    width: 100%;
+    background-color: var(--bg-color);
+    border-radius: 0.5rem;
+}
+
+/* ----------------- NAVIGATION BAR + PROFILE PIC ----------------- */
+
+.nav {
+    width: 100%;
+    height: 10rem;
+    display: flex;
+    gap: 2rem;
+}
+
+.pictureHolder {
+    flex: 0 0 10rem;
+    height: 10rem;
+}
+
+.picture {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background-color: var(--secondary-bg-color);
+    color: var(--button-color);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.navRight {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.upper {
+    flex: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.title {
+    margin: 0;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.bottom {
+    flex: 1;
+}
+
+.links {
+    position: relative; /* ehhez képest mozog a csík */
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    list-style: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.tabButton {
+    padding: 0.5rem 0;
+    border: none;
+    border-bottom: 3px solid transparent;
+    background: none;
+    color: var(--text-color);
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.6;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.tabButton:hover {
+    opacity: 1;
+}
+
+.active {
+    opacity: 1;
+}
+
+/* a közös, csúszó csík az aktív menüpont alatt */
+.indicator {
+    position: absolute;
+    left: 0;
+    height: 3px;
+    border-radius: 3px;
+    background-color: var(--secondary-accent-color);
+    transition: transform 0.3s ease, width 0.3s ease;
+}
+
+/* ----------------- TARTALOM ----------------- */
+
+.content {
+    margin-top: 3rem;
+}
+
+.sectionTitle {
+    margin: 0 0 2rem;
+    font-size: 1.75rem;
+}
+
+/* a Versenyeim fül csoportjai között legyen térköz */
+.eventSection + .eventSection {
+    margin-top: 4rem;
+}
+
+/* az összecsukható csoportok címe: kattintható gomb + nyíl */
+.groupToggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0;
+    border: none;
+    background: none;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.chevron {
+    width: 1.5rem;
+    height: 1.5rem;
+    transition: transform 0.2s ease;
+}
+
+/* összecsukva jobbra mutat a nyíl */
+.chevronCollapsed {
+    transform: rotate(-90deg);
+}
+
+.empty {
+    margin: 0;
+    opacity: 0.7;
+}
+
+.eventGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+}
+
+.wishlistItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.removeButton {
+    padding: 10px 20px;
+    border: 1px solid var(--secondary-bg-color);
+    border-radius: 7px;
+    background: transparent;
+    color: var(--text-color);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.removeButton:hover {
+    background-color: var(--secondary-bg-color);
+    color: var(--secondary-text-color);
+}
+
+/* ----------------- ADATAIM ŰRLAP ----------------- */
+
+.form {
+    padding: 2rem;
+    border-radius: 17px;
+    background-color: var(--secondary-bg-color);
+    color: var(--secondary-text-color);
+    box-shadow: 15px 15px 30px #bebebe, -1px -1px 10px #ffffff;
+}
+
+.formTitle {
+    margin: 0 0 2rem;
+}
+
+.fieldGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem 20px;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+/* keskeny képernyőn egymás alá kerül a két oszlop */
+@media (max-width: 1100px) {
+    .columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+.formSubtitle {
+    margin: 2.5rem 0 1.5rem;
+    font-size: 1.25rem;
+}
+
+.hint {
+    margin: -1rem 0 1.5rem;
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.label {
+    font-size: 0.9rem;
+    color: var(--button-color);
+}
+
+.input {
+    margin: 0; /* a Login-Registration.css globális select szabálya ad margin-bottomot */
+    padding: 1rem;
+    border: 1.5px solid var(--accent-color);
+    border-radius: 1rem;
+    background: none;
+    color: var(--secondary-text-color);
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.input:focus {
+    outline: none;
+    border-color: var(--button-color);
+}
+
+/* nem szerkesztő módban: halványabb, keret nélküli mezők */
+.input:disabled {
+    border-color: transparent;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--secondary-text-color);
+    opacity: 1;
+    cursor: default;
+}
+
+/* "Nincs megadva" szöveg az üres mezőkben */
+.input::placeholder {
+    color: var(--secondary-text-color);
+    opacity: 0.5;
+    font-style: italic;
+}
+
+/* a lenyíló lista elemei fehér háttéren jelennek meg, ezért sötét szöveg kell */
+.input option {
+    color: var(--text-color);
+}
+
+/* fehér naptár ikon a sötét háttéren */
+.input::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+}
+
+.error {
+    margin: 1.5rem 0 0;
+    color: #ff6b6b;
+}
+
+.buttonRow {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 2rem;
+}

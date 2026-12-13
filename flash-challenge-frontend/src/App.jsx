@@ -6,6 +6,7 @@ import Registration from './pages/Login-Register/Registration';
 import Profile from './pages/Profile/Profile';
 import Events from './pages/Events/Events'
 import EventDetails from './pages/EventDetails/EventDetails';
+import EventEntry from './pages/EventEntry/EventEntry';
 
 /*
 
@@ -35,6 +36,7 @@ function App() {
           <Route path="/profile" element={<Profile />} />
           <Route path="/events" element={<Events />} />
           <Route path="/events/:id" element={<EventDetails />} />
+          <Route path="/events/:id/entry" element={<EventEntry />} />
 
         </Routes>
       </main>

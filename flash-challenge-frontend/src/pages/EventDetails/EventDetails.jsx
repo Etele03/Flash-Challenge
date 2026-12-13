@@ -54,8 +54,11 @@ function EventDetails() {
                     </div>
                 </div>
 
-            <div className={styles.buttonRow}>
-                <button className={styles.entryButton}>
+                <div className={styles.buttonRow}>
+                    <button
+                        className={styles.entryButton}
+                        onClick={() => navigate(`/events/${event.id}/entry`)}
+                    >
                         <span>Nevezés</span>
                         <ArrowRight className={styles.entryIcon} />
                     </button>
